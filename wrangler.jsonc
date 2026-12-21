@@ -1,0 +1,14 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "atc-dashboard",
+  "compatibility_date": "2026-12-20",
+  // Sitio 100% estático: Workers solo sirve los archivos de `dist/`.
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "drop-trailing-slash"
+  },
+  // wrangler crea el dominio y su registro DNS en la primera publicación.
+  "routes": [{ "pattern": "atc.jpxoi.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}
